@@ -10,7 +10,11 @@ C. Summary: summary in 6 words or less the company's culture
 Example of Googles Cultural Summary:
 
 1.Openness
+
 2.Innovation
+
 3.Excellence that comes with smartness
+
 4.Hands-on approach
+
 5.Small-company-family rapport
