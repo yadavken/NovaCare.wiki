@@ -1,0 +1,1 @@
+For the next 3 to 5 years you will create a list of OKRs w/ metrics AND also evaluate each in terms of potential ethical impacts/issues. You should have a minimum of 3 ORKs
