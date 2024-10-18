@@ -12,8 +12,13 @@ Look at examples like Google Ethics policy (found [here](https://ai.google/princ
 Consider the following ideas from AI NOW report 2018:
 
 1.Expanding AI fairness beyond a focus on mathematics and statistical fairness toward issues of justice
+
 2.Accounting for the many forms of labor required to create and maintain AI systems
+
 3.Committing to deeper interdisciplinarity in AI
+
 4.Analyzing race, gender and power in AI
+
 5.Developing new policy interventions and strategic litigation
+
 6.Building coalitions between researchers, civil society, and organizers within the techno
