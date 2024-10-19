@@ -2,6 +2,8 @@ Write in full paragraphs not bullets a statement that addresses each of the ques
 
 1)Goals: what are the goals?
 
+Caresphere aims to revolutionize the diagnostic process in healthcare by reducing the amout of time taken for accurate results by atleast 30%in its first year of operation.
+
 2)Idea Origination: where did your idea come from ( a class, a job, a need)?
 
 3)Purpose/Values/Mission: what is the purpose, values, and mission?
