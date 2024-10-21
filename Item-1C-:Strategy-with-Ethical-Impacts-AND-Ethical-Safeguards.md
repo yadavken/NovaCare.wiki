@@ -19,6 +19,7 @@ Key Results :
  - Implement training programs for healthcare providers on data protection protocols.
 
 
+
 **C.2: Metrics** 
 
 OKR 1 : Metric for diagnostic time reduction will be measured by comparing pre- and post-CareSphere implementation data. Success will be defined by a reduction of at least 30% in diagnostic times for 70% of cases in participating hospitals.
@@ -28,6 +29,7 @@ OKR 2 : Satisfaction will be measured through periodic surveys of healthcare pro
 OKR 3 : Compliance success will be measured by regular internal and external audits ensuring no breaches or non-compliance issues arise. Metrics include passing HIPAA and GDPR audits with no major violations.
 
 
+
 **C.3: Ethical Impact(s)/Issue(s)**
  
 OKR 1 :  The accelerated diagnostic process could lead to unintended consequences such as misdiagnoses or reliance on incomplete data. Machine learning models may be trained on biased datasets, leading to skewed results for underrepresented populations.
@@ -35,6 +37,7 @@ OKR 1 :  The accelerated diagnostic process could lead to unintended consequence
 OKR 2 : Survey results could be biased if feedback is collected only from certain types of healthcare professionals (e.g., those in resource-rich settings), leading to an inaccurate assessment of satisfaction across diverse clinical environments.
 
 OKR 3 : A potential risk is the mishandling of sensitive patient data during the process of improving and fine-tuning the system. Any breach or non-compliance with HIPAA or GDPR could have devastating consequences for both patients and healthcare providers.
+
 
 
 **C.4: Ethical Safeguards**
