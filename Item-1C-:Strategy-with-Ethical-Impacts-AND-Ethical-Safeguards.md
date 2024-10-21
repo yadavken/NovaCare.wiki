@@ -19,7 +19,7 @@ Key Results :
  - Implement training programs for healthcare providers on data protection protocols.
 
 
-**C.2: Metrics **
+**C.2: Metrics** 
 
 OKR 1 : Metric for diagnostic time reduction will be measured by comparing pre- and post-CareSphere implementation data. Success will be defined by a reduction of at least 30% in diagnostic times for 70% of cases in participating hospitals.
 
