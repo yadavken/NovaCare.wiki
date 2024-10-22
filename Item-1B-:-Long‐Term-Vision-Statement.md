@@ -7,8 +7,8 @@
 
 **4)Key Questions:**
 
-Question 1: How can CareSphere target its machine learning models and prevent them from being biased while addressing equitable care to all the patient populations?
+- How can CareSphere target its machine learning models and prevent them from being biased while addressing equitable care to all the patient populations?
 
-Question 2: What strategies could be used to ensure the confidence of healthcare providers and patients in respect of data security and privacy?
+- What strategies could be used to ensure the confidence of healthcare providers and patients in respect of data security and privacy?
 
-Question 3: How can CareSphere keep on improving the tools that they have without stabilising to the evolving needs of healthcare professionals and patients?
+- How can CareSphere keep on improving the tools that they have without stabilising to the evolving needs of healthcare professionals and patients?
