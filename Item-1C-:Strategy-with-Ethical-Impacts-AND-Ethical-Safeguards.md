@@ -35,6 +35,13 @@ Key Results :
 
 **C.2: Metrics**
 
+OKR 1 : It will be achieved through comparison of the data obtained by pre- and post-CareSphere implementation. Success will be measured in terms of at least 30% reduction of time spent on diagnosis for 70 percent of cases in the hospitals taking part.
+
+OKR 2 : The satisfaction of the healthcare professionals will be measured through periodic surveys using a rating scale from 0 to 100%. The desired target is an average score of 95% or higher for user satisfaction.
+
+
+OKR 3 : Compliance success  will be assessed with the help of regular internal and external audits ensuring no breaches or non-compliance issues arise. Metrics include passing HIPAA and GDPR audits with no major violations.
+
 
 CareSphere's objective for the first year is to reduce at least 30% the time required for patient diagnosis, with at least 70% of the patients being able to achieve this in five to six months after starting the use of this tool. The primary caregivers involve doctors, nurses, technicians, and administrators of all socioeconomic and ethnic groups. Such healthcare professionals gain advantage from rather fast and cost effective diagnostics, hence getting more time to take care of patients.
 Patients belonging to any age, income, race or gender get faster diagnosis and treatment which reduces the time taken to attend to patients, improving the recovery rate. There are improvements in the operating procedures and the overhead costs for the hospitals and clinics, while outside agencies like HIPAA in the US and GDPR within Europe guarantee observance of data security requirements.
