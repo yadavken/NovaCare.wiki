@@ -1,5 +1,4 @@
-
-C.1 : OKRs
+**C.1 : OKRs**
 
 Objective 1 : Reduce the time required for patient diagnosis by 30% during the first year of implementation and ensure that at least 70% of the patients are able to receive diagnosis within five to six months of beginning the use of CareSphere.
 
@@ -32,7 +31,7 @@ Implement studies related to best practices of data protection and appropriate r
 
 
 
-C.2: Metrics
+**C.2: Metrics**
 
 OKR 1 : It will be achieved through comparison of the data obtained by pre- and post-CareSphere implementation. Success will be measured in terms of at least 30% reduction of time spent on diagnosis for 70 percent of cases in the hospitals taking part.
 
@@ -41,7 +40,9 @@ OKR 2 : The satisfaction of the healthcare professionals will be measured throug
 
 OKR 3 : Compliance success  will be assessed with the help of regular internal and external audits ensuring no breaches or non-compliance issues arise. Metrics include passing HIPAA and GDPR audits with no major violations.
 
-C.3: Ethical Impact(s)/Issue(s)
+
+
+**C.3: Ethical Impact(s)/Issue(s)**
 
 OKR 1 : The streamlined approach to diagnostic procedures may also have adverse effects such as misdiagnoses or reliance on incomplete data. There is a likelihood that the machine learning models have been developed using biased datasets, leading to skewed results for underrepresented populations.
 
