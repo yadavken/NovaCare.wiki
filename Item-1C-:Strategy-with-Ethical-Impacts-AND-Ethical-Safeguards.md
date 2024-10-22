@@ -56,7 +56,14 @@ OKR 2 : Survey results could be biased if feedback is collected only from certai
 
 OKR 3 : Mishandling of sensitive patient data could also pose a potential threat as more of that data is used to train the system. If there’s any breach or non-compliance with HIPAA or GDPR, the patients and the healthcare providers are likely to suffer dire consequences
 
+<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-86cddb05-7fff-bf25-de9c-208b39a14a59"><div dir="ltr" style="margin-left:0pt;" align="left">
+Stakeholder | Financial Risk | Privacy Risk | Conflicting Interest Risk
+-- | -- | -- | --
+Customer | Low | High | Mid
+Company | High | Low | Mid
+Doctor | Mid | Low | Mid
 
+</div><br /><br /></b>
 
 
 
