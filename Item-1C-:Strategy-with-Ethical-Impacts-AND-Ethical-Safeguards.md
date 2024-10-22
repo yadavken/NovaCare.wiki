@@ -32,6 +32,7 @@ Key Results :
 
 
 
+
 **C.2: Metrics**
 
 OKR 1 : It will be achieved through comparison of the data obtained by pre- and post-CareSphere implementation. Success will be measured in terms of at least 30% reduction of time spent on diagnosis for 70 percent of cases in the hospitals taking part.
@@ -44,6 +45,9 @@ OKR 3 : Compliance success  will be assessed with the help of regular internal a
 
 
 
+
+
+
 **C.3: Ethical Impact(s)/Issue(s)**
 
 OKR 1 : The streamlined approach to diagnostic procedures may also have adverse effects such as misdiagnoses or reliance on incomplete data. There is a likelihood that the machine learning models have been developed using biased datasets, leading to skewed results for underrepresented populations.
@@ -51,6 +55,7 @@ OKR 1 : The streamlined approach to diagnostic procedures may also have adverse 
 OKR 2 : Survey results could be biased if feedback is collected only from certain types of healthcare professionals (e.g., those in resource-rich settings),which may lead the survey results to be distorted along with expectations of satisfaction with services given the settings.
 
 OKR 3 : Mishandling of sensitive patient data could also pose a potential threat as more of that data is used to train the system. If there’s any breach or non-compliance with HIPAA or GDPR, the patients and the healthcare providers are likely to suffer dire consequences
+
 
 
 
