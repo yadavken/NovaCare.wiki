@@ -1,42 +1,53 @@
-**C.1 : OKRs**
 
-Objective 1 : Reduce patient diagnostic time by 30% within the first year of implementation, with at least 70% of patients benefiting from faster diagnosis within five to six months of using CareSphere.
+C.1 : OKRs
 
-Key Results : 
-- Implement the first version of CareSphere in five hospitals and measure diagnostic time reductions.
-- Achieve diagnostic time reduction for at least 70% of patient cases within the target period.
-
-Objective 2 : Ensure a 95% satisfaction rate from healthcare professionals (doctors, nurses, technicians) using CareSphere within 18 months of deployment.
-
-Key Results : 
- - Conduct satisfaction surveys every three months across multiple user categories.
- - Achieve an average satisfaction score of 95% based on ease of use, accuracy, and diagnostic time reduction.
-
-Objective 3 : Maintain 100% compliance with HIPAA and GDPR data protection regulations across all deployments within the first year of operation.
-
-Key Results : 
- - Perform bi-annual audits to ensure compliance.
- - Implement training programs for healthcare providers on data protection protocols.
+Objective 1 : Reduce the time required for patient diagnosis by 30% during the first year of implementation and ensure that at least 70% of the patients are able to receive diagnosis within five to six months of beginning the use of CareSphere.
 
 
+Key Results :
 
-**C.2: Metrics** 
+Implement the first version of CareSphere in five hospitals and measure diagnostic time reductions.
 
-OKR 1 : Metric for diagnostic time reduction will be measured by comparing pre- and post-CareSphere implementation data. Success will be defined by a reduction of at least 30% in diagnostic times for 70% of cases in participating hospitals.
-
-OKR 2 : Satisfaction will be measured through periodic surveys of healthcare professionals, using a rating scale from 0 to 100%. The target metric is an average score of 95% or higher for user satisfaction.
-
-OKR 3 : Compliance success will be measured by regular internal and external audits ensuring no breaches or non-compliance issues arise. Metrics include passing HIPAA and GDPR audits with no major violations.
+Achieve a reduction of diagnostic time for at least 70% of cases in patients averaging that sought for the treatment, around the specified period.
 
 
+Objective 2 : Achieve an overall 95% satisfaction rate from healthcare professionals (doctors, nurses, technicians) operating CareSphere through the period of the first 18 months following commencement of use.
 
-**C.3: Ethical Impact(s)/Issue(s)**
- 
-OKR 1 :  The accelerated diagnostic process could lead to unintended consequences such as misdiagnoses or reliance on incomplete data. Machine learning models may be trained on biased datasets, leading to skewed results for underrepresented populations.
 
-OKR 2 : Survey results could be biased if feedback is collected only from certain types of healthcare professionals (e.g., those in resource-rich settings), leading to an inaccurate assessment of satisfaction across diverse clinical environments.
+Key Results :
 
-OKR 3 : A potential risk is the mishandling of sensitive patient data during the process of improving and fine-tuning the system. Any breach or non-compliance with HIPAA or GDPR could have devastating consequences for both patients and healthcare providers.
+Conduct satisfaction surveys every other month among a wide range of responsive users.
+
+Achieve an average satisfaction score of 95% in regard to ease of use, accuracy and timely diagnosis.
+
+
+Objective 3 : 100% achievement rates in HIPAA and gdpr compliance regulations pertaining to deployment of CareSphere across all regions within the first year of operation.
+
+Key Results :
+
+Compliance audits should be conducted at least twice a year for all the facilities.
+Implement studies related to best practices of data protection and appropriate recommendations to healthcare providers.
+
+
+
+
+
+C.2: Metrics
+
+OKR 1 : It will be achieved through comparison of the data obtained by pre- and post-CareSphere implementation. Success will be measured in terms of at least 30% reduction of time spent on diagnosis for 70 percent of cases in the hospitals taking part.
+
+OKR 2 : The satisfaction of the healthcare professionals will be measured through periodic surveys using a rating scale from 0 to 100%. The desired target is an average score of 95% or higher for user satisfaction.
+
+
+OKR 3 : Compliance success  will be assessed with the help of regular internal and external audits ensuring no breaches or non-compliance issues arise. Metrics include passing HIPAA and GDPR audits with no major violations.
+
+C.3: Ethical Impact(s)/Issue(s)
+
+OKR 1 : The streamlined approach to diagnostic procedures may also have adverse effects such as misdiagnoses or reliance on incomplete data. There is a likelihood that the machine learning models have been developed using biased datasets, leading to skewed results for underrepresented populations.
+
+OKR 2 : Survey results could be biased if feedback is collected only from certain types of healthcare professionals (e.g., those in resource-rich settings),which may lead the survey results to be distorted along with expectations of satisfaction with services given the settings.
+
+OKR 3 : Mishandling of sensitive patient data could also pose a potential threat as more of that data is used to train the system. If there’s any breach or non-compliance with HIPAA or GDPR, the patients and the healthcare providers are likely to suffer dire consequences
 
 
 
