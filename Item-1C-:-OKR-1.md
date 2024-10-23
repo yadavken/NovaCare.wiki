@@ -1,4 +1,4 @@
-**1.C.1: OKR **
+**1.C.1: OKR**
 
 CareSphere's objective for the first year is to reduce at least 30% the time required for patient diagnosis, with at least 70% of the patients being able to achieve this in five to six months after starting the use of this tool. The primary caregivers involve doctors, nurses, technicians, and administrators of all socioeconomic and ethnic groups. Such healthcare professionals gain advantage from rather fast and cost effective diagnostics, hence getting more time to take care of patients.Patients belonging to any age, income, race or gender get faster diagnosis and treatment which reduces the time taken to attend to patients, improving the recovery rate. There are improvements in the operating procedures and the overhead costs for the hospitals and clinics, while outside agencies like HIPAA in the US and GDPR within Europe guarantee observance of data security requirements.Stakeholders offer and receive assistance from each other: patients obtain quicker health services in return for members of the healthcare institutions being more productive, health entities cut back on their expenses and data protection within the health system is guaranteed. The technology implemented by CareSphere balances all of those forces in order to change the diagnostic workflow in healthcare.
 
@@ -31,7 +31,7 @@ Analysis of Ethical Impact Risk:
 
    - Conflicting Interest Risk: Patients may be interested in maintaining control over their data and ensuring transparency into how their data is used. On the other hand, CareSphere and healthcare providers may value efficiency and speed in diagnosis and may overlook patients' informed consent rights or privacy needs.
 
-2. Company (CareSphere):
+2. Company:
    - Financial Risk: CareSphere faces significant financial risk due to its responsibility to protect sensitive patient information. A data breach could result in lawsuits, fines, loss of trust, and could severely impact the company's financial stability.
 
    - Privacy Risk: As a company, CareSphere is more focused on managing patient privacy risks than itself. However, failure to adhere to strict data protection protocols could have serious consequences, including reputational damage and penalties for noncompliance with regulations such as HIPAA and GDPR.
