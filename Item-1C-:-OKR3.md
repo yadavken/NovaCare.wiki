@@ -1,6 +1,7 @@
 **1.C.1 : OKR**
 
-CareSphere aims to implement comprehensive user training and support programs for healthcare providers to ensure successful adoption and utilization of its ML platform within the first year. The key milestone is to provide training sessions for at least 80% of the healthcare staff at 50 targeted hospitals and clinics within the first six months of deployment. This training will include online modules, in-person workshops, and ongoing support resources, designed to help users effectively leverage the platform's capabilities in their clinical workflows. By equipping healthcare providers with the necessary skills and knowledge, CareSphere seeks to enhance diagnostic accuracy and overall patient care.
+CareSphere plans to create training and support programs for healthcare providers to ensure they use machine learning platforms effectively in the first year. The main goal is to hold training sessions for at least 80% of the healthcare staff at the chosen 50 hospitals and clinics within the first six months. This training will include online lessons, in-person workshops, and helpful resources to support the users in using the platform well in their workspace with patients. CareSphere wants to help healthcare workers by improving their skills and knowledge, so they can make better diagnoses and take better care of patients.
+
 
 **1.C.2: Metrics**
 
