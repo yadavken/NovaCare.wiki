@@ -33,7 +33,8 @@ Hospitals | Mid | Low | Low | None
 Analysis of Ethical Impact Risk
 
 
-Patients : Patients face significant risks regarding Privacy as sensitive information may be exposed during training sessions. If real patient cases are discussed without appropriate safeguards, there could be violations of confidentiality, leading to a loss of trust in the healthcare system. The Violation of Rights is a mid-level concern, as patients have a right to privacy and informed consent regarding their data. However, the financial implications for patients remain low, as they are not directly responsible for training costs.
+Patients : Patients have big risks to their privacy because their personal information might get revealed during training sessions. If real patient cases are discussed without proper safeguards, it could break patient privacy and cause people to lose trust in the healthcare system. The violation of rights is a moderate problem because patients have the right to keep their information private and to know how their data will be used. However, patients don't have to worry much about the training costs as they don't pay for it directly.
+
 
 Healthcare Providers : Healthcare Providers encounter Privacy risks, albeit to a lesser extent, as they are trained to handle sensitive data responsibly. There may also be Conflicting Interests, as providers must balance their reliance on the technology with the necessity of maintaining their clinical judgment and skills. Financial risks are low, as the costs of training programs are typically absorbed by the healthcare institution rather than the providers themselves.
 
