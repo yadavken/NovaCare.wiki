@@ -1,7 +1,7 @@
 **A. Core Items**
 
 1. **Patient Privacy and Data Protection**
-   The safeguarding of all patient data and privacy is the responsibility of CareSphere. It is important to mention that the healthcare sector involves highly confidential data regarding individuals and as such CareSphere has to observe HIPAA in the US and GDPR in Europe. This policy entails, among others, putting in place robust cybersecurity controls including data encryption throughout its lifecycle and making sure that data is anonymized whenever possible. The company will also systematically review its infrastructure on a regular basis in a bid to avoid breaches and minimize the chances of any unauthorized access. Also, in compliance with the law on data protection, patients will have full control over their data which includes the ability to view or change their records or even delete them.
+   The safeguarding of all patient data and privacy is the primary responsibility of CareSphere. It is important to mention that the healthcare sector involves highly confidential data regarding individuals and as such CareSphere has to observe HIPAA in the US and GDPR in Europe. This policy entails, among others, putting in place robust cybersecurity controls including data encryption throughout its lifecycle and making sure that data is anonymized whenever possible. The company will also systematically review its infrastructure on a regular basis in a bid to avoid breaches and minimize the chances of any unauthorized access. Also, in compliance with the law on data protection, patients will have full control over their data which includes the ability to view or change their records or even delete them.
 
 
 2. **Bias-Free Algorithms**
