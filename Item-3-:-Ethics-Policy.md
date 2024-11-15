@@ -1,14 +1,17 @@
 **A. Core Items**
 
 1. **Patient Privacy and Data Protection**
+
    The safeguarding of all patient data and privacy is the primary responsibility of CareSphere. It is important to mention that the healthcare sector involves highly confidential data regarding individuals and as such CareSphere has to observe HIPAA in the US and GDPR in Europe. This policy entails, among others, putting in place robust cybersecurity controls including data encryption throughout its lifecycle and making sure that data is anonymized whenever possible. The company will also systematically review its infrastructure on a regular basis in a bid to avoid breaches and minimize the chances of any unauthorized access. Also, in compliance with the law on data protection, patients will have full control over their data which includes the ability to view or change their records or even delete them.
 
 
 2. **Bias-Free Algorithms**
+
    CareSphere will emphasize equity and bias minimization in its machine learning and AI models as they are deployed. Biases in healthcare are likely to be misdiagnosis or disparities in treatment among different demographic populations. CareSphere will address this by training its algorithms on datasets that include a variety of social, racial, gender and economic strata. The organization’s concern in this regard is about how data is used and that biased diagnosis is not applicable. Also, CareSphere will help healthcare providers understand the rationale of the algorithms’ decisions.
 
 
 3. **Ethical Use of AI**
+
    CareSphere’s use of artificial intelligence and machine learning will strictly adhere to ethical principles, ensuring that AI is used as a support system rather than a replacement for human judgment. This policy emphasizes that AI in healthcare should augment the decision-making of doctors, nurses, and technicians rather than automate decisions outright. The company will also limit the scope of AI use to clinically approved areas, ensuring that AI tools are rigorously tested before being deployed into patient care workflows. It is essential to remember that healthcare professionals are ultimately responsible for the decisions made, with AI serving only as an aid.
 
 4. **Interdisciplinary Collaboration**
