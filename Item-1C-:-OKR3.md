@@ -33,13 +33,13 @@ Hospitals | Mid | Low | Low | None
 Analysis of Ethical Impact Risk
 
 
-Patients : Patients have big risks to their privacy because their personal information might get revealed during training sessions. If real patient cases are discussed without proper safeguards, it could break patient privacy and cause people to lose trust in the healthcare system. The violation of rights is a moderate problem because patients have the right to keep their information private and to know how their data will be used. However, patients don't have to worry much about the training costs as they don't pay for it directly.
+- Patients : Patients have big risks to their privacy because their personal information might get revealed during training sessions. If real patient cases are discussed without proper safeguards, it could break patient privacy and cause people to lose trust in the healthcare system. The violation of rights is a moderate problem because patients have the right to keep their information private and to know how their data will be used. However, patients don't have to worry much about the training costs as they don't pay for it directly.
 
 
-Healthcare Providers : Healthcare providers face some privacy risks, but they are better at managing them because they are trained to handle sensitive information carefully. There can be conflicting interests because providers need to rely on technology while still using their own judgment and skills in healthcare. Financial risks are low because healthcare institutions usually pay for training programs instead of the healthcare providers.
+- Healthcare Providers : Healthcare providers face some privacy risks, but they are better at managing them because they are trained to handle sensitive information carefully. There can be conflicting interests because providers need to rely on technology while still using their own judgment and skills in healthcare. Financial risks are low because healthcare institutions usually pay for training programs instead of the healthcare providers.
 
 
-Hospitals :Hospitals and clinics face financial risks that are moderate because spending money on extensive training programs can be expensive. The chances of privacy issues are low because organizations usually have rules to protect patient information. There are very few conflicting interests because the hospitals want to improve patient care using technology, which matches their goals. Hospitals mostly aim to provide ethical training that helps build trust and safety for patients.
+- Hospitals :Hospitals and clinics face financial risks that are moderate because spending money on extensive training programs can be expensive. The chances of privacy issues are low because organizations usually have rules to protect patient information. There are very few conflicting interests because the hospitals want to improve patient care using technology, which matches their goals. Hospitals mostly aim to provide ethical training that helps build trust and safety for patients.
 
 
 
