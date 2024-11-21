@@ -12,7 +12,8 @@
 
 3. **Ethical Use of AI**
 
-   Artificial Intelligence and machine learning in the scope of activities by NovaCare will be practiced with strict adherence to ethical principles, using AI only to complement human judgement and not to replace it. Such a policy establishes that AI in medicine should always assist doctors, nurses or technicians in making decisions rather than making the decision by itself. At the same time the boundaries of power of AI application by the company will be confined to clinically consistent areas with the purpose of protecting the patients by proving the efficacy of AI tools before they are employed in the patient care. The focus must also be on the fact that all people working in the healthcare are accountable for the decisions taken with AI only a tool of assistance.
+   Artificial Intelligence and machine learning in the scope of activities by NovaCare will be practiced with strict adherence to ethical principles, using AI only to complement human judgment and not to replace it. Such a policy establishes that AI in medicine should always assist doctors, nurses or technicians in making decisions rather than making the decision by itself. At the same time the boundaries of power of AI application by the company will be confined to clinically consistent areas with the purpose of protecting the patients by proving the efficacy of AI tools before they are employed in the patient care. The focus must also be on the fact that all people working in healthcare are accountable for the decisions taken with AI only as a tool of assistance.
+
 
 4. **Interdisciplinary Collaboration**
 
